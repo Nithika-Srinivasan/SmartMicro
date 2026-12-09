@@ -58,6 +58,11 @@ Students complete assigned projects, submit work evidence, receive MSME feedback
 
 [Explore the Interactive Figma Prototype](https://www.figma.com/proto/CWFgmjyj8rGb2T56udDS5H/SMARTMICRO?page-id=0%3A1&team_id=1594223557834329402&node-id=2002-2&t=lr7ci9Ay0QytJStp-1)
 
+<img width="618" height="1099" alt="IMG_20261209_105757 jpg" src="https://github.com/user-attachments/assets/e0b849d4-f064-47a7-8a85-e5ab7af0e2bc" />
+<img width="620" height="1102" alt="IMG_20261209_105734 jpg" src="https://github.com/user-attachments/assets/9b643008-8b40-494e-b58d-5b52e919a894" />
+<img width="626" height="1113" alt="IMG_20261209_105639 jpg" src="https://github.com/user-attachments/assets/ac493e72-c8b2-4d7a-a262-62a47fc92a01" />
+<img width="624" height="1109" alt="IMG_20261209_105704 jpg" src="https://github.com/user-attachments/assets/41485636-14e3-43a6-9945-9869ce4ed293" />
+
 ## 📊 Pilot Plan
 
 A proposed pilot involving 100 students and 20 MSMEs is planned to evaluate task completion, user satisfaction, business value, and repeat participation.
